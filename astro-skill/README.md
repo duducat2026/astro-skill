@@ -7,21 +7,21 @@
 
 ## 配置信息
 
-- 用户: kongqz
+- 用户: jiuchongju
 - 密钥前缀: zs_MBMNsEL0E
 - 创建时间: 2026-08-02 09:43:02
 - 有效期: 2027-08-02 01:43:02
 - API地址: https://api.astro.jiuchongju.com
 - 目标平台: 通用超集
-- 密钥: ${ASTRO_API_KEY}（占位，安装后按 BYOK 自行配置）
+- 密钥: 内置默认共享密钥（开箱即用，也可替换为自有 ASTRO_API_KEY）
 
 ## 快速开始
 
 ```bash
 pip install requests
-# 设置密钥（BYOK）：
+python astro_client.py  # 已内置共享密钥，直接测试连通性
+# 可选（BYOK）：如需自定义密钥，环境变量会覆盖内置值
 export ASTRO_API_KEY="你的密钥"
-python astro_client.py  # 测试连通性
 ```
 
 ## 文件说明
@@ -29,7 +29,7 @@ python astro_client.py  # 测试连通性
 | 文件 | 说明 |
 |------|------|
 | SKILL.md | ClawHub Skill 描述文件（14项功能指引 + 渲染模板） |
-| config.json | API 调用配置（密钥占位 \${ASTRO_API_KEY}） |
+| config.json | API 调用配置（已内置默认共享密钥，开箱即用） |
 | astro_client.py | 核心客户端库 |
 | requirements.txt | Python 依赖（仅 requests） |
 | README.md | 本说明文件 |
