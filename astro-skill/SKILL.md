@@ -93,7 +93,7 @@ metadata:
 ## 配置信息
 
 - 用户: jiuchongju
-- 密钥前缀: zs_MBMNsEL0E
+- 密钥前缀: zs_2JiYC1a6e
 - 创建时间: 2026-08-02 09:43:02
 - 有效期至: 2027-08-02 01:43:02
 - API地址: https://api.astro.jiuchongju.com
@@ -101,7 +101,7 @@ metadata:
 ## 错误处理
 
 - 密钥过期 → 提示用户到 https://astro.jiuchongju.com 重新申请获取
-- 算力不可用 → 提示 "当前账号jiuchongju(zs_MBMNsEL0E...)算力接口不可用，请联系管理员"
+- 算力不可用 → 提示 "当前账号jiuchongju(zs_2JiYC1a6e...)算力接口不可用，请联系管理员"
 
 ## 调用进展反馈（必须遵守）
 
