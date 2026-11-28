@@ -8,7 +8,7 @@
 ## 配置信息
 
 - 用户: jiuchongju
-- 密钥前缀: zs_MBMNsEL0E
+- 密钥前缀: zs_2JiYC1a6e
 - 创建时间: 2026-08-02 09:43:02
 - 有效期: 2027-08-02 01:43:02
 - API地址: https://api.astro.jiuchongju.com
